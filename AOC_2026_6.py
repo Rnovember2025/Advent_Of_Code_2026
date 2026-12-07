@@ -42,7 +42,7 @@ for s in structures.items():
     if len(s[1]) != 4:
         edges[s[0]] = s[1][:]
 
-placed = [1284, 1039, 911]
+placed = [corner_center, *structures[corner_center]]
 
 for row in range(2,41):
     possibles = edges[grid[row-1][0]]
